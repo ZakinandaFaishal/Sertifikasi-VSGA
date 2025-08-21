@@ -1,0 +1,50 @@
+/* Font Inter */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8fafc;
+    margin: 0;
+}
+
+main {
+  margin-bottom: 2rem; /* kasih jarak antara konten dan footer */
+}
+
+/* Konten utama fleksibel */
+.content-wrapper {
+  flex-grow: 1;
+}
+
+/* Animasi fade-in */
+.fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Styling sidebar */
+#sidebar nav {
+    padding: 20px;
+}
+#sidebar ul li {
+    margin: 15px 0;
+}
+#sidebar ul li a {
+    font-weight: 500;
+}
+
+/* Footer */
+.footer {
+  width: 100%;
+  padding: 20px 0;
+  text-align: center;
+  background-color: #f1f1f1;
+}
+
+/* Sidebar transisi smooth */
+#sidebar {
+  transition: transform 0.3s ease-in-out;
+}
+
+/* Animasi */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
